@@ -1,0 +1,11 @@
+Question,Faithfulness,Answer Relevancy,Context Precision,Context Recall
+My product arrived broken. What should I do?,1.0,0.8033307671409674,0.9999999999,1.0
+How long does a refund take?,1.0,0.7957422510487261,0.9999999999,1.0
+I received the wrong product. What can I do?,1.0,0.8443329106587459,0.9999999999,1.0
+Can I get a 50% discount?,0.0,0.0,0.0,0.0
+Can I return a product after 5 days?,1.0,0.9709610267281924,0.9999999999,1.0
+What should I do if some parts are missing?,1.0,0.6843928227992021,0.9999999999,1.0
+Can I return a product damaged by misuse?,1.0,0.9248989292753699,0.9999999999,1.0
+Do I need the original packaging?,0.6666666666666666,0.5232511273626486,0.9999999999,1.0
+When should I report a damaged product?,1.0,0.9207713002119586,0.9999999999,1.0
+Can I get a replacement for a damaged product?,0.75,0.8560035718465407,0.9999999999,1.0

@@ -1,10 +1,15 @@
-# Virtual environment
-venv/
 
-# Environment variables / secrets
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
-# Python
+# Virtual environments
+venv/
+venv-ragas/
+.venv/
+
+# Python cache
 __pycache__/
 *.py[cod]
 *.pyo
@@ -12,28 +17,39 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Data
+# Dataset files
 data/raw/*
 data/processed/*
 data/external/*
 
-# Models
-models/*
+# Keep the support policy document
+!data/raw/documents/
+!data/raw/documents/**
+!data/raw/documents/return_policy.txt
+
+# Qdrant local database
+qdrant_storage/
+
+# Model checkpoints
+models/
 *.pt
 *.pth
 *.onnx
 
 # Logs
-logs/*
+logs/
 *.log
 
 # IDE
 .vscode/
 
-# OS
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS files
 .DS_Store
 Thumbs.db
 
 # Temporary files
 *.tmp
-*.tempni
+*.temp

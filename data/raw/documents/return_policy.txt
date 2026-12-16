@@ -1,0 +1,34 @@
+# Demo E-commerce Store – Return and Refund Policy
+
+Note: This is a fictional policy created for an AI project demonstration. It is not the policy of a real retailer.
+
+## 1. Return Eligibility
+- Products can be returned within 7 days of delivery.
+- Products must be unused and returned with their original packaging.
+- Customers must provide their order ID.
+
+## 2. Damaged Products
+- Customers can request a return or replacement if a product arrives damaged.
+- Customers should upload clear photos showing the damage.
+- Damage claims should be submitted within 48 hours of delivery.
+- The support team will review the submitted photos before approving the request.
+
+## 3. Wrong Items
+- If a customer receives the wrong product, they can request a replacement or refund.
+- The customer should report the issue within 7 days of delivery.
+
+## 4. Missing Parts
+- If a product is missing accessories or components, customers can contact support.
+- The support team will verify the issue and arrange a replacement part or another suitable resolution.
+
+## 5. Refund Process
+- Refunds are initiated after the return is approved.
+- Refunds are sent to the original payment method.
+- Processing may take 5–7 business days after approval.
+
+## 6. Non-Returnable Products
+- Products damaged due to customer misuse are not eligible for returns.
+- Products without their original packaging may require additional review.
+
+## 7. Contact Support
+Customers can contact the support team for help with returns, replacements and refunds.
